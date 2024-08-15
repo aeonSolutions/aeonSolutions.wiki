@@ -5,8 +5,8 @@
 Last update: 15-08-2024
 </p>
 
-Miguel is eager to leverage his expertise, drive innovation, and contribute to technological advancements.
-Thank you for considering him in your search. For HR and business inquiries send an email to [mtpsilva@gmail.com](mailto:mtpsilva@gmail.com)
+Miguel is eager to leverage his expertise, drive innovation, and contribute to technological advancements. On his [LinkedIn profile](https://www.linkedin.com/in/migueltomas/), you can find PDF copies of Miguel's university diplomas, course certifications, recommendation letters, and links to published scientific papers.
+
 
 If you like Miguel's work and are looking to design and deploy your own customized electronics hardware, your own customized software or are looking to advance your business and need to implement a digital transformation, you can hire Miguel on:
 
@@ -23,6 +23,8 @@ alternatively, one can send a direct message on WhatsApp / Telegram using the fo
 
 </div>
 
+Thank you 🙏 for considering him in your search. <br>
+**For HR and business inquiries**, send an email to mtpsilva@gmail.com, alternatively, click next to [schedule an online meeting](https://calendar.app.google/95o4Y6yT8FztrA6p6).
 
 ### Official Profiles Online
 Below is a list of ALL my *official profiles online* on other platforms and websites I use during my workday and work activity. <br>
