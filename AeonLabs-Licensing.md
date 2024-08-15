@@ -1,3 +1,11 @@
+**Navigation** | [AeonLabs Main Index](https://github.com/aeonSolutions/aeonSolutions/blob/main/aeonSolutions-Main-Index.md)  >>  [AeonLabs Wiki](https://github.com/aeonSolutions/aeonSolutions/wiki)
+>> AeonLabs Licensing
+
+<p align="right">
+ <a href="https://github-com.translate.goog/aeonSolutions/PCB-Prototyping-Catalogue/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
+Last update: 15-08-2024
+</p>
+
 Before proceeding to download any of AeonLab's open-source code software and/or open hardware electronics make sure you are choosing the right license for your project.
 
 <br>
