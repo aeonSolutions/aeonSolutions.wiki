@@ -11,6 +11,22 @@ Last update: 15-08-2024
 - See [here](https://github.com/aeonSolutions/aeonSolutions/wiki/How-to-Hire-AeonLabs) how to hire AeonLabs.
 - See [here](https://github.com/aeonSolutions/aeonSolutions/wiki/Where-to-Buy) where to buy any of AeonLabs's hardware electronics.
 
+There are 2 ways to navigate AeonLabs's repositories here on GitHub. The icon below, to the right, will take you to another page where repositories are displayed using a conventional landing page design & styling. This option is suited to all those users who are only looking for a solution to a problem and not into the real technical details. If you're a consumer type of person I recommend the conventional website layout. 
+
+If you like code and more technical information, I recommend the icon below to the left to navigate AeonLabs's repositories using GitHub's default webpage layout  
+
+<p align="center">
+ <a href="https://aeonsolutions.github.io/">
+ <img alt="View this repository using Github's default webpage layout" height="100" src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/diy_icon.png"></a>
+  &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+  <a href="https://github.com/aeonSolutions">
+  <img alt="View this repository in a conventional landing page" height="100" src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/pcb_icon.png">
+ </a> <br>
+ <sup>View this repository in a conventional landing page</sup>
+  &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+ <sup> View this repository using Github's default webpage layput</sup>
+</p>
+
 ## License
 
 Before proceeding to download any of AeonLab's open-source code for software solutions and/or open hardware electronics for smart devices and data acquisition make sure you are choosing the right license for your project. See [AeonLabs Solutions for Open Hardware & Open Source Code](https://github.com/aeonSolutions/aeonSolutions/wiki/AeonLabs-Licensing) for more information. For commercial business solutions contact AeonLabs ℹ️ using the contacts above. Thank you 🙏.
