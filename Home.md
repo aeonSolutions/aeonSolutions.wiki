@@ -23,7 +23,7 @@ The Beta Participant Agreement is a legal document being executed between you an
 Bug reports and pull requests are welcome on any of AeonLabs repositories. This project is intended to be a safe, welcoming space for collaboration, and contributors are expected to adhere to the [code of conduct](https://github.com/aeonSolutions/OpenScience-Dataverse-API-C-library/blob/main/CODE_OF_CONDUCT.md).
 
 - Contributing
-  - [Your Contributions Matter](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Your-Contributions-Matter)
+  - [Your Contributions Matter](https://github.com/aeonSolutions/aeonSolutions/wiki/Your-Contributions-Matter)
   - [Contributor Code of Conduct](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Contributor-Code-of-Conduct)
 
 ## Coding standards
