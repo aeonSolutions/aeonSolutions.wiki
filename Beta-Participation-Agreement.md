@@ -1,3 +1,10 @@
+**Navigation** | [AeonLabs Main Index](https://github.com/aeonSolutions/aeonSolutions/blob/main/aeonSolutions-Main-Index.md)  >>  [AeonLabs Wiki](https://github.com/aeonSolutions/aeonSolutions/wiki)  >>  Beta Participation Agreement
+
+<p align="right">
+ <a href="https://github-com.translate.goog/aeonSolutions/aeonSolutions/wiki?_x_tr_sl=en&_x_tr_tl=nl&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
+Last update: 15-08-2024
+</p>
+
 ### About The Beta Participant Agreement
 
 Congratulations on being selected to participate in AeonLabs’s Beta Program! This Beta Participant Agreement is a legal document being executed between you and AeonLabs a personal brand of [Miguel T.](https://www.linkedin.com/in/migueltomas/) (“AeonLabs”) that outlines conditions for participating in the Beta Program. It is important for AeonLabs that you are comfortable with these terms. While it may not be exciting reading, you should read the entire agreement before you sign it. If you do not understand or agree to any part of the agreement, you should not sign this document and instead ask questions before completing it.
