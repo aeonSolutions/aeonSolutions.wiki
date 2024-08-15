@@ -11,9 +11,9 @@ Last update: 15-08-2024
 - See [here](https://github.com/aeonSolutions/aeonSolutions/wiki/How-to-Hire-AeonLabs) how to hire AeonLabs.
 - See [here](https://github.com/aeonSolutions/aeonSolutions/wiki/Where-to-Buy) where to buy any of AeonLabs's hardware electronics.
 
-There are 2 ways to navigate AeonLabs's repositories here on GitHub. The icon below, to the right, will take you to another page where repositories are displayed using a conventional landing page design & styling. This option is suited to all those users who are only looking for a solution to a problem and not into the real technical details. If you're a consumer type of person I recommend the conventional website layout. 
+There are 2 ways to navigate AeonLabs's repositories here on GitHub. The icon below, to the lft, will take you to another page where repositories are displayed using a conventional landing page design & styling. This option is suited to all those users who are only looking for a solution to a problem and not into the real technical details. If you're a consumer type of person I recommend the conventional website layout. 
 
-If you like code and more technical information, I recommend the icon below to the left to navigate AeonLabs's repositories using GitHub's default webpage layout  
+If you like code and more technical information, I recommend the icon below to the right to navigate AeonLabs's repositories using GitHub's default webpage layout  
 
 <p align="center">
  <a href="https://aeonsolutions.github.io/">
