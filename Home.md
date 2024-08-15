@@ -32,6 +32,21 @@ Bug reports and pull requests are welcome on any of AeonLabs repositories. This 
   - [Your Contributions Matter](https://github.com/aeonSolutions/aeonSolutions/wiki/Your-Contributions-Matter)
   - [Contributor Code of Conduct](https://github.com/aeonSolutions/aeonSolutions/wiki/Contributor-Code-of-Conduct)
 
+### Sponsor Open Solutions [![contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat&label=Contributions&colorA=red&colorB=black	)](#)
+AeonLabs invests time and resources in providing open-source code & open hardware electronics for anyone to use. <br>
+Did you like any of AeonLab's solutions? Help and Support Miguel's open work by becoming a GitHub sponsor. It starts with only $1 / 1€.
+
+<p align="center">
+    <a href="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/become_a_sponsor/aeonlabs-github-sponsorship-agreement.docx">
+        <img height="40" src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/want_to_become_a_sponsor.png">
+    </a>
+    <a href="https://github.com/sponsors/aeonSolutions">
+        <img height="40" src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/become_a_github_sponsor.png">
+    </a>
+</p>
+
+<br>
+
 ## Coding standards
 
 Please make sure tests pass before committing, and add new tests for new additions.
