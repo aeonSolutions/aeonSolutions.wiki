@@ -12,9 +12,9 @@ Last update: 15-08-2024
 <br />
 
 ## Join the Beta Program
-Join the beta program to test and debug to provide feedback, ideas, modifications, suggestions, and improvements. In return, write your article in your blog or post it on social media. See participation conditions on the [Wiki](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Beta-Participation-Agreement).  
+Join the beta program to test and debug to provide feedback, ideas, modifications, suggestions, and improvements. In return, write your article in your blog or post it on social media. See participation conditions on the [Wiki](https://github.com/aeonSolutions/aeonSolutions/wiki/Beta-Participation-Agreement).  
 
-**[Beta Participation Agreement](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Beta-Participation-Agreement)**
+**[Beta Participation Agreement](https://github.com/aeonSolutions/aeonSolutions/wiki/Beta-Participation-Agreement)**
 
 The Beta Participant Agreement is a legal document being executed between you and AeonLabs that outlines the conditions for participating in the Beta Program.
 
