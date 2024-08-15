@@ -31,6 +31,11 @@ If you like Miguel's work and are looking to design and deploy your own customiz
 Thank you 🙏 for considering him in your search. <br>
 **For HR and business inquiries**, send an email to mtpsilva@gmail.com, alternatively, click next to [schedule an online meeting](https://calendar.app.google/95o4Y6yT8FztrA6p6) on Miguel's calendar app.
 
+## Technical Support
+Need technical support for any of my projects I have freely available here? <br>
+Need Technical support on prototyping a smart device like the ones I have available here? <br>
+Click [here](https://github.com/sponsors/aeonSolutions) or on the sponsor button at the top and right side pane. Thank you
+
 ### Official Profiles Online
 Below is a list of ALL my *official profiles online* on other platforms and websites I use during my workday and work activity. <br>
 <sup>Any other I ask not to include in your search. Thank you.</sup> <br>
