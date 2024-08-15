@@ -56,8 +56,6 @@ Did you like any of AeonLab's solutions? Help and Support Miguel's open work by 
 The optimized design files for each of the hardware electronics listed are only available to my sponsors on GitHub Sponsors.
 It features many PCB optimizations such as much more energy efficiency and much less EMI  on the boards. This means, for instance, much better hardware performance and lasting battery life. 
 
-Enjoy, and thanks for the support! ❤️
-
 Learn more about **Sponsorware** at [https://github.com/aeonSolutions/sponsorware](https://github.com/aeonSolutions/sponsorware) 💰.
 
 <p align="center">
@@ -68,6 +66,8 @@ Learn more about **Sponsorware** at [https://github.com/aeonSolutions/sponsorwar
         <img height="40" src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/become_a_github_sponsor.png">
     </a>
 </p>
+
+Enjoy, and thanks for the support! ❤️
 
 <br>
 
