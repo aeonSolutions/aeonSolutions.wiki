@@ -13,7 +13,12 @@ If you like Miguel's work and are looking to design and deploy your own customiz
 - [Fiverr](https://www.fiverr.com/s/GjmPxe). 
 - [Guru](https://www.guru.com/freelancers/miguel-tomas)
 
-alternatively, one can send a direct message on WhatsApp / Telegram using the following number +32 471 632 520.  Include a subject and a short summary of what you need. 
+ Before making any kind of call (voice, video), send me a simple message on ...
+- WhatsApp
+- Telegram
+- WeChat
+
+...using the following number +32 471 632 520 to check my schedule and availability. Include a subject and a short summary of what you need.  Thank you. 🙏
 
 <p align="center">
 <a href="https://discord.gg/hw3j3RwfJf">
@@ -54,8 +59,5 @@ Below is a list of ALL my *official profiles online* on other platforms and webs
 - Telegram : + 32 471 632 520
 - Email: mtpsilva@gmail.com
 - Zoom / Google Meet / MS Teams
-
-Before making any kind of call (voice, video), send me a simple message to check my schedule and availability. Thank you. 🙏
-
 
 <br>
