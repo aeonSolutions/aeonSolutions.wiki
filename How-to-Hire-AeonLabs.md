@@ -24,7 +24,7 @@ alternatively, one can send a direct message on WhatsApp / Telegram using the fo
 </div>
 
 Thank you 🙏 for considering him in your search. <br>
-**For HR and business inquiries**, send an email to mtpsilva@gmail.com, alternatively, click next to [schedule an online meeting](https://calendar.app.google/95o4Y6yT8FztrA6p6).
+**For HR and business inquiries**, send an email to mtpsilva@gmail.com, alternatively, click next to [schedule an online meeting](https://calendar.app.google/95o4Y6yT8FztrA6p6) on Miguel's calendar app.
 
 ### Official Profiles Online
 Below is a list of ALL my *official profiles online* on other platforms and websites I use during my workday and work activity. <br>
