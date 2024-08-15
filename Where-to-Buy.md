@@ -2,14 +2,14 @@
    <img src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/raw/main/media/home_automation.jpg" height="300">
 </p>
 
-**Navigation** | [AeonLabs Main Index](https://github.com/aeonSolutions/aeonSolutions/blob/main/aeonSolutions-Main-Index.md)  >>  [Main Page - Open Hardware Electronics](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue)  >> [Open Hardware Electronics Wiki](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki)  >> Where to Buy
+**Navigation** | [AeonLabs Main Index](https://github.com/aeonSolutions/aeonSolutions/blob/main/aeonSolutions-Main-Index.md)  >>  [AeonLabs Wiki](https://github.com/aeonSolutions/aeonSolutions/wiki) >> Where to Buy
 
 <p align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/PCB-Prototyping-Catalogue/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
 Last update: 15-08-2024
 </p>
 
-Anyone can buy any of Aeonlabs hardware electronics and smart devices in the stores listed below:
+Anyone can buy any of Aeonlab's hardware electronics and smart devices in the stores listed below:
 
 <br>
 
@@ -73,7 +73,7 @@ I will design your custom PCB for your DIY or Maker projects. Free of charge. Co
 <br />
 
 ## Order a custom-made PCB delivered to your door
-Is possible to own or license any of the PCB designs publicly available here. Order custom-made, designed, and assembled PCBs according to the buyer's specifications.
+It is possible to own or license any of the PCB designs publicly available here, order custom-made, designed, and assembled PCBs according to the buyer's specifications.
 
 Buyer will get a more professional PCB without the usage of any fast deployment PCB modules available elsewhere on the internet, and instead, with all components built into the PCB.  
 
