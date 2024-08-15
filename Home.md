@@ -1,7 +1,3 @@
-<p align="center">
-   <img src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/raw/main/media/home_automation.jpg" height="300">
-</p>
-
 **Navigation** | [AeonLabs Main Index](https://github.com/aeonSolutions/aeonSolutions/blob/main/aeonSolutions-Main-Index.md)  >>  AeonLabs Wiki
 
 <p align="right">
