@@ -51,4 +51,4 @@ The majority of AeonLabs software applications and hardware electronics are avai
 
 <br>
 
-If the open source license model [isn't the right fit](https://www.gnu.org/licenses/why-not-lgpl.html) for your project or you have concerns about being able to comply with the license terms, [contact AeonLabs. ](mailto:mtpsilva@gmail.com). I can help you secure rights to develop, use, and distribute your application or hardware under a choice of [commercial license packages].
+If the open source license model [isn't the right fit](https://www.gnu.org/licenses/why-not-lgpl.html) for your project or you have concerns about being able to comply with the license terms, [contact AeonLabs. ](mailto:mtpsilva@gmail.com). AeonLabs can help you secure rights to develop, use, and distribute your application or hardware under a choice of specific commercial license packages more suited to your business.
